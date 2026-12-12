@@ -1,4 +1,4 @@
-# DevOps Beginners Bootcamp
+# DevOps Beginners BootCamp
 
 A beginner-friendly DevOps project that showcases a simple Node.js landing page for learning modern cloud and infrastructure concepts. The application presents a DevOps-focused welcome screen and is designed to be used as a starter project for exploring Linux, Docker, CI/CD, cloud computing, and container orchestration.
 
