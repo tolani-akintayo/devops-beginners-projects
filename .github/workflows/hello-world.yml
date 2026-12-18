@@ -1,4 +1,4 @@
-name: Hello-World Ci pipeline
+name: Hello World Ci pipeline
 
 on:
   push:
